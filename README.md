@@ -25,3 +25,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [I wired 5 Claude Code hooks. Two never fired](https://youtu.be/aR5c3T0jqvc) · E028 · 2026-11-22 · [write-up](https://dev.to/agentshipped/claude-code-hooks-i-wired-5-and-2-never-fired-4ejp)
 - [My agent tried a bad commit. One exit code stopped it, and it retried once #Shorts](https://youtu.be/_OPT2tsNkIs) · E024 · 2026-11-24
 - [I ran the same prompt twice. Three lines in CLAUDE.md changed the answer #Shorts](https://youtu.be/8CIohboLTu0) · E014 · 2026-11-28
+- [I sent six bad commits at two gates. Each one missed a different one](https://youtu.be/N3DSkDEnKEA) · E029 · 2026-11-29 · [write-up](https://dev.to/agentshipped/git-hook-vs-claude-code-hook-each-missed-a-different-commit-m7m)
