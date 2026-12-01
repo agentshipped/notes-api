@@ -26,3 +26,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [My agent tried a bad commit. One exit code stopped it, and it retried once #Shorts](https://youtu.be/_OPT2tsNkIs) · E024 · 2026-11-24
 - [I ran the same prompt twice. Three lines in CLAUDE.md changed the answer #Shorts](https://youtu.be/8CIohboLTu0) · E014 · 2026-11-28
 - [I sent six bad commits at two gates. Each one missed a different one](https://youtu.be/N3DSkDEnKEA) · E029 · 2026-11-29 · [write-up](https://dev.to/agentshipped/git-hook-vs-claude-code-hook-each-missed-a-different-commit-m7m)
+- [Revert the fix: does the agent's new test actually fail? #Shorts](https://youtu.be/ds5OzpN_89M) · E011 · 2026-12-01
