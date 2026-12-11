@@ -30,3 +30,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [My file cache served stale data on 199 of 200 rewrites #Shorts](https://youtu.be/XZ7a9_co06k) · E020 · 2026-12-03
 - [I planted two bugs behind four passing tests. A read-only agent found both](https://youtu.be/PlZRT3prO0g) · E030 · 2026-12-06 · [write-up](https://dev.to/agentshipped/a-read-only-subagent-found-2-bugs-behind-4-green-tests-129f)
 - [I capped a headless Claude Code run at 10 cents. It stopped itself #Shorts](https://youtu.be/uyiA1uAkUBo) · E026 · 2026-12-08
+- [My agent's load tester refused 500 req/s. No flag can change that #Shorts](https://youtu.be/O57rb3if3DQ) · E033 · 2026-12-10
