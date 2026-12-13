@@ -32,3 +32,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [I capped a headless Claude Code run at 10 cents. It stopped itself #Shorts](https://youtu.be/uyiA1uAkUBo) · E026 · 2026-12-08
 - [My agent's load tester refused 500 req/s. No flag can change that #Shorts](https://youtu.be/O57rb3if3DQ) · E033 · 2026-12-10
 - [My CI gate went silent for 19 minutes. One timer per step found why #Shorts](https://youtu.be/iC3YqUZAaqU) · E035 · 2026-12-12
+- [I capped one Claude Code run three ways. The clock left an empty file](https://youtu.be/axH95W3ej9w) · E031 · 2026-12-13 · [write-up](https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk)
