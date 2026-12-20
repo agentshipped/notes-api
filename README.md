@@ -34,3 +34,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [My CI gate went silent for 19 minutes. One timer per step found why #Shorts](https://youtu.be/iC3YqUZAaqU) · E035 · 2026-12-12
 - [I capped one Claude Code run three ways. The clock left an empty file](https://youtu.be/axH95W3ej9w) · E031 · 2026-12-13 · [write-up](https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk)
 - [My allow list let npm install run. One hook line stopped it #Shorts](https://youtu.be/NmqDHNuuOrw) · E039 · 2026-12-19
+- [I put every Claude Code call through one hook. Two of five blocks were wrong](https://youtu.be/-HDHZ4_dsiE) · E036 · 2026-12-20 · [write-up](https://dev.to/agentshipped/a-17-line-hook-gated-every-claude-code-call-2-of-5-blocks-were-wrong-47kk)
