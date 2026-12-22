@@ -35,3 +35,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [I capped one Claude Code run three ways. The clock left an empty file](https://youtu.be/axH95W3ej9w) · E031 · 2026-12-13 · [write-up](https://dev.to/agentshipped/capping-a-claude-code-run-the-clock-left-an-empty-file-45lk)
 - [My allow list let npm install run. One hook line stopped it #Shorts](https://youtu.be/NmqDHNuuOrw) · E039 · 2026-12-19
 - [I put every Claude Code call through one hook. Two of five blocks were wrong](https://youtu.be/-HDHZ4_dsiE) · E036 · 2026-12-20 · [write-up](https://dev.to/agentshipped/a-17-line-hook-gated-every-claude-code-call-2-of-5-blocks-were-wrong-47kk)
+- [Your /init file costs 487 tokens every session. Four lines cost 53 #Shorts](https://youtu.be/RhstBeA9CHY) · E045 · 2026-12-22
