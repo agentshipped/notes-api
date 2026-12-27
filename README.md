@@ -37,3 +37,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [I put every Claude Code call through one hook. Two of five blocks were wrong](https://youtu.be/-HDHZ4_dsiE) · E036 · 2026-12-20 · [write-up](https://dev.to/agentshipped/a-17-line-hook-gated-every-claude-code-call-2-of-5-blocks-were-wrong-47kk)
 - [Your /init file costs 487 tokens every session. Four lines cost 53 #Shorts](https://youtu.be/RhstBeA9CHY) · E045 · 2026-12-22
 - [Your chat rule shows up zero times in the code after /clear #Shorts](https://youtu.be/jFHpL3RGdmM) · E047 · 2026-12-24
+- [Claude Code copies your .env into files? One hook denied 3 of 3](https://youtu.be/aqa5-tNm1yA) · E040 · 2026-12-27 · [write-up](https://dev.to/agentshipped/a-claude-code-env-hook-3-of-3-hand-made-leaks-denied-2993)
