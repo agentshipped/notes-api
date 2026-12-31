@@ -39,3 +39,4 @@ Videos on the Agent Shipped channel that use this repo:
 - [Your chat rule shows up zero times in the code after /clear #Shorts](https://youtu.be/jFHpL3RGdmM) · E047 · 2026-12-24
 - [Claude Code copies your .env into files? One hook denied 3 of 3](https://youtu.be/aqa5-tNm1yA) · E040 · 2026-12-27 · [write-up](https://dev.to/agentshipped/a-claude-code-env-hook-3-of-3-hand-made-leaks-denied-2993)
 - [Your secret hook missed a plain password. Zero matches #Shorts](https://youtu.be/xVi-qqxgXHs) · E041 · 2026-12-29
+- [Logs eating your Claude Code context? A subagent kept Messages at 6k #Shorts](https://youtu.be/21toxXxYel8) · E046 · 2026-12-31
